@@ -11,4 +11,4 @@ langgraph-checkpoint-sqlite==3.2.0
 python-jobspy==1.5.0
 ddgs==9.16.1
 crawl4ai==0.9.6
-chardet==5.2.0
+chardet==7.7.0
